@@ -12,4 +12,15 @@ First of all, the information is going to be saved in indexedb and I am going to
 2. I will use the <Suspense>, transition hook and deferredValue to solve this
 3. I can use two things, one is get the podcaster by pagination and the other one is the Virtualized List to show only visibled podcasters
 4. The same as the problem 3, but maybe only the Virtualized List
-5. Evetytime the I am going to get the information from the database, I will check if today was already refreshed or not. So I will save the last time cached date in the indexedb and a attribute to know if it was already refreshed, this attribute will be save in the context too to not check the database all the time.
+5. I am going to get the information from the database, I will check if today was already refreshed or not. So I will save the last time cached date in the indexedb and a attribute to know if it was already refreshed, this attribute will be save in the context too to not check the database all the time.
+
+# Thoughts
+1. The Side Panel Component needs the context information, but maybe I can pass by props. It is in the layout, I could pass the props 
+through the layout
+2. The Detail Component where the are the episodes, can by load by Import() to split code
+3. The same with the Episode Component, I can use the Import() to split code
+4. The blue loading indication at top right on the header, is used when a new page is loaded (Main, Detail, Episode), to control this I am going to create another context exclusive only for global loading states, so the rest of the components won't re-render when it context is changed
+
+
+
+
